@@ -14,7 +14,7 @@
 body {
   background-color: var(--xmas-snow) !important;
   color: var(--xmas-dark) !important;
-  background-image: url("/assets/images/winter_bg.jpeg");
+  background-image: url("/assets/images/winter_bg_1.jpeg");
   background-size: cover;
 }
 
