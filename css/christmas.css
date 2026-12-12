@@ -1,0 +1,104 @@
+/* =========================================
+   Drop-in Christmas Theme for Jekyll
+   ========================================= */
+
+:root {
+  --xmas-red: #b3000c;
+  --xmas-green: #165b33;
+  --xmas-gold: #d4af37;
+  --xmas-snow: #fffafa;
+  --xmas-dark: #1a2421;
+}
+
+/* Festive Page Background & Typography */
+body {
+  background-color: var(--xmas-snow) !important;
+  color: var(--xmas-dark) !important;
+}
+
+h1, h2, h3, .site-title {
+  color: var(--xmas-green) !important;
+}
+
+a {
+  color: var(--xmas-red) !important;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: var(--xmas-green) !important;
+  text-decoration: underline wavy var(--xmas-gold);
+}
+
+/* Candy Cane Top Border */
+body::before {
+  content: "";
+  display: block;
+  height: 8px;
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 9999;
+  background: repeating-linear-gradient(
+    -45deg,
+    var(--xmas-red),
+    var(--xmas-red) 12px,
+    #ffffff 12px,
+    #ffffff 24px,
+    var(--xmas-green) 24px,
+    var(--xmas-green) 36px,
+    #ffffff 36px,
+    #ffffff 48px
+  );
+}
+
+/* Festive Header & Footer Accents */
+header, .site-header {
+  border-bottom: 3px solid var(--xmas-gold) !important;
+  background-color: #ffffff !important;
+}
+
+footer, .site-footer {
+  border-top: 3px solid var(--xmas-green) !important;
+  background-color: #f4f8f5 !important;
+}
+
+/* Holiday Cards, Blockquotes & Code Blocks */
+blockquote {
+  border-left: 4px solid var(--xmas-red) !important;
+  background-color: #fff5f5;
+  padding: 0.75rem 1rem;
+  border-radius: 0 6px 6px 0;
+}
+
+pre, code {
+  border: 1px solid #d8e2dc;
+  border-radius: 6px;
+}
+
+/* Subtle Pure-CSS Snowfall Overlay */
+body::after {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 9998;
+  background-image: 
+    radial-gradient(4px 4px at 20px 30px, #ffffff, rgba(0,0,0,0)),
+    radial-gradient(6px 6px at 40px 70px, #e3f2fd, rgba(0,0,0,0)),
+    radial-gradient(5px 5px at 90px 40px, #ffffff, rgba(0,0,0,0)),
+    radial-gradient(4px 4px at 160px 120px, #e3f2fd, rgba(0,0,0,0));
+  background-repeat: repeat;
+  background-size: 200px 200px;
+  animation: xmas-snow 10s linear infinite;
+  opacity: 0.75;
+}
+
+@keyframes xmas-snow {
+  0% { background-position: 0 0, 0 0, 0 0, 0 0; }
+  100% { background-position: 200px 400px, -100px 300px, 100px 200px, 0 400px; }
+}
