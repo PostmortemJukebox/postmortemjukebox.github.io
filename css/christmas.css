@@ -63,7 +63,7 @@ header, .site-header {
 
 footer, .site-footer {
   border-top: 3px solid var(--xmas-green) !important;
-  background-color: #f4f8f5 !important;
+  /* background-color: #f4f8f5 !important; */
 }
 
 /* Holiday Cards, Blockquotes & Code Blocks */
