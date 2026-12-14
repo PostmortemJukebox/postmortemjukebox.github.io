@@ -15,7 +15,9 @@ body {
   background-color: var(--xmas-snow) !important;
   color: var(--xmas-dark) !important;
   background-image: url("/assets/images/winter_bg_3.jpeg");
-  background-size: contain;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
 }
 
 h1, h2, h3, .site-title {
